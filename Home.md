@@ -2,10 +2,10 @@
 - Montaje del KIT.
 - Instalación de la controladora.
 - Esquema de conexiones [Crius SE 2.X](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Crius-SE-V2.5.png)
-- Instalación y configuración del firmware.
-- Arduino.
-- Comunicaciones.
-- [Bluetooth](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Bluetooth.pdf).
+- Instalación de Arduino y librerías.
+- Configuración del firmware (PIDs, Control sin PIDs, Protocolos, Servos, GPS Local, LCD, OFFSET).
+- Puesta en marcha: Calibración, Home, Información LCD.
+- Comunicaciones: [Bluetooth](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Bluetooth.pdf).
 
 
 
