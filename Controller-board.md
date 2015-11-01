@@ -2,6 +2,8 @@
 
 ![Crius SE V2.5](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Crius-SE-V2.5.png)
 
+* UART/FTDI RX <-- Telemetry Source
+* UART/FTDI TX --> Serial Output
 * D5 Button Home
 * D6 Button Calibration
 * D7 LOCAL GPS TX (connect to RX on GPS)
