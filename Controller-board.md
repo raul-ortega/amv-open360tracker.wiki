@@ -1,4 +1,7 @@
 # Crius SE V2.X (Arduino 8/168/328 based):
+
+![Crius SE V2.5](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Crius-SE-V2.5.png)
+
 * D5 Button Home
 * D6 Button Calibration
 * D7 LOCAL GPS TX (connect to RX on GPS)
