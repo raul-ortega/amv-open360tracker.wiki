@@ -11,7 +11,7 @@
 
 - Controladora
 - PIDs 
--[Control sin PIDs](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Sistema-de-Control-de-Servo-PAN-sin-PIDS.md)
+- [Control sin PIDs](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Sistema-de-Control-de-Servo-PAN-sin-PIDS.md)
 
 ### Protocolos
 
