@@ -1,6 +1,8 @@
 # amv-open360tracker
 ### Montaje del KIT
 
+- [Manual de montaje](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Manual-de-Montaje-del-Kit-aleman.pdf) (idioma alemán, fuente origianl http://fpv-community.de)
+
 ### Instalación de la controladora
 
 - [Esquema de conexiones](https://github.com/raul-ortega/amv-open360tracker/wiki/Controller-board): Crius SE 2.X, Aruino (328p/2560), APM
