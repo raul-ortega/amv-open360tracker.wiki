@@ -17,6 +17,13 @@
 
 ### Protocolos
 
+- GPS Telemetry (telemería GPS directa)
+- MAVLINK
+- RVOSD
+- FrSKY D
+- FrSKY X
+- HOTT
+
 ### Servos
 
 - Servo PAN
@@ -37,7 +44,7 @@
 
 ### Comunicaciones Serie
 - Comunicaciones: [Bluetooth](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Bluetooth.pdf).
-
+- [Telemetría Orange OpenLRSng](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Telemetria-Orange-OpenLRSng.pdf)
 
 
 
