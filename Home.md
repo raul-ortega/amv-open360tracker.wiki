@@ -19,15 +19,20 @@
 
 - Servo PAN
 - [Servo Tilt](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Efecto-Easing-en-Servo-TILT-para-antenas-pesadas.pdf)
+
 ### GPS Local
-### LCD
+
+### LCD Display
+
 ### Otros parámetros de configuración
 - Declinación
-- OFFSET.
+- OFFSET
+
 ### Puesta en marcha
 - Calibración
 - Set Home
-- Información LCD.
+- Información LCD
+
 ### Comunicaciones Serie
 - Comunicaciones: [Bluetooth](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Bluetooth.pdf).
 
