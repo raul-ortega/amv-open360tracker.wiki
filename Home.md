@@ -46,5 +46,7 @@
 - [Bluetooth](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Bluetooth.pdf).
 - [Telemetría Orange OpenLRSng](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Telemetria-Orange-OpenLRSng.pdf)
 
+### Configuraciones:
 
+- [NAZE32 + Cleanflight + FrsKY D](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/NAZE32%2BCleanflight%2BGPS%2BFrSkyD.pdf)
 
