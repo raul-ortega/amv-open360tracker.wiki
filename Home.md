@@ -18,7 +18,8 @@
 - [Servo Tilt](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Efecto-Easing-en-Servo-TILT-para-antenas-pesadas.pdf)
 - GPS Local
 - LCD Display
-
+- Declinación
+- OFFSET
 ### Modos de funcionamiento
 
 - SERVOTEST
@@ -32,10 +33,6 @@
 - FrSKY D
 - FrSKY X
 - HOTT
-
-### Otros parámetros de configuración
-- Declinación
-- OFFSET
 
 ### Puesta en marcha
 - Calibración
