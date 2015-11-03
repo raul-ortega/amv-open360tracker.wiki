@@ -20,6 +20,7 @@
 - LCD Display
 - Declinación
 - Offset
+
 ### Modos de funcionamiento
 
 - SERVOTEST
@@ -35,13 +36,14 @@
 - HOTT
 
 ### Puesta en marcha
+
 - Calibración
 - Set Home
 - Información LCD
 
 ### Comunicaciones serie
 
-- Comunicaciones: [Bluetooth](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Bluetooth.pdf).
+- [Bluetooth](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Bluetooth.pdf).
 - [Telemetría Orange OpenLRSng](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Telemetria-Orange-OpenLRSng.pdf)
 
 
