@@ -19,7 +19,7 @@
 - GPS Local
 - LCD Display
 - Declinación
-- OFFSET
+- Offset
 ### Modos de funcionamiento
 
 - SERVOTEST
