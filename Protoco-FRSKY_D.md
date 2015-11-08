@@ -34,4 +34,14 @@ Será necesario tener las siguientes líneas sin comentar:
 
 `#define BAUD 9600`
 
-El protocolo FRSKY_D ha sido verfificado por el usuario rortega de la comunidad española de FPV.  
+## Vídeo Demostración
+
+A continuación el vídeo de demostración de funcionamiento del compañero rortega de la comunidad española de FPV.
+
+[![ScreenShot](https://i.ytimg.com/vi/q7Tuwkey8dA/hqdefault.jpg)](https://www.youtube.com/watch?v=q7Tuwkey8dA) 
+
+## Descargas
+
+Si quieres verificar el funcionamiento del tracker con este protocolo, puedes descargar el archivo [FrSKY-D.log](https://github.com/raul-ortega/amv-open360tracker/blob/master/telemetry-logs/FrSky-D.log) con la telemetría de un vuelo simulado. Sólo necesitas establecer un enlace inalhámbrico entre tu ordenador y el tarcker, y utilizar cualquier programa de comunicaciones series para enviar las tramas en formato FrSKY D (por ejemplo Hércules).
+
+
