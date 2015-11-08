@@ -14,7 +14,7 @@ Para utilizar este protocolo es necesario disponer de los siguientes dispositivo
 
 * En la **estación de tierra**:
 
-     - Un módulo transmisor FrSKY DJT.
+     - Un módulo transmisor [FrSKY DJT](http://www.frsky-rc.com/product/pro.php?pro_id=8).
 
      - Una emisora compatible con módulos DJT, como por ejemplo Turnigy 9x, Taranis, etc...
 
