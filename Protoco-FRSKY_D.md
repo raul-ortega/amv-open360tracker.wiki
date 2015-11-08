@@ -30,8 +30,8 @@ La señal de telemetría se tomará del módulo DJT
 
 Será necesario tener las siguientes líneas sin comentar:
 
-#define FRSKY_D
+`#define FRSKY_D`
 
-#define BAUD 9600
+`#define BAUD 9600`
 
 El protocolo FRSKY_D ha sido verfificado por el usuario rortega de la comunidad española de FPV.  
