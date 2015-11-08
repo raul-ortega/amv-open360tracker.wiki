@@ -37,7 +37,7 @@
 
 ### Puesta en marcha
 
-- Calibración
+- [Calibración](https://github.com/raul-ortega/amv-open360tracker/wiki/Calibraci%C3%B3n)
 - Set Home
 - Información LCD
 
