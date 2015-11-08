@@ -4,7 +4,7 @@ Para utilizar este protocolo es necesario disponer de los siguientes dispositivo
 
 * En el aeromodelo:
 
-..* Receptor FrSKY D compatible.
+- Receptor FrSKY D compatible.
 
 ** Hub FrSKY D o una controladora o dispositivo capaz de codificar las posiciones GPS en tramas Hub de FrSKY.
 
