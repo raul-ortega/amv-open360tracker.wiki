@@ -31,7 +31,7 @@
 - GPS Telemetry (telemería GPS directa)
 - MAVLINK
 - RVOSD
-- FrSKY D
+- [FrSKY D](https://github.com/raul-ortega/amv-open360tracker/wiki/Protoco-FRSKY_D)
 - FrSKY X
 - HOTT
 
