@@ -6,7 +6,7 @@ Para utilizar este protocolo es necesario disponer de los siguientes dispositivo
 
 * En el **aeromodelo**:
 
-     - Receptor FrSKY D compatible (por ejemplo DR4-II).
+     - Receptor FrSKY D compatible (por ejemplo [DR4-II](http://www.frsky-rc.com/product/pro.php?pro_id=24)).
 
      - [Hub Sensor FrSKY](http://www.frsky-rc.com/product/pro.php?pro_id=103),  una controladora o dispositivo capaz de codificar las posiciones GPS en tramas Hub de FrSKY (por ejemplo [NAZE32 + cleanflight](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/NAZE32%2BCleanflight%2BGPS%2BFrSkyD.pdf)).
 
