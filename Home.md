@@ -37,9 +37,9 @@
 
 ### Puesta en marcha
 
-- [Calibración](https://github.com/raul-ortega/amv-open360tracker/wiki/Calibraci%C3%B3n)
-- Set Home
-- Información LCD
+- [Calibración](https://github.com/raul-ortega/amv-open360tracker/wiki/Calibraci%C3%B3n).
+- [Set Home](https://github.com/raul-ortega/amv-open360tracker/wiki/Set-Home).
+- Información LCD.
 
 ### Comunicaciones serie
 
