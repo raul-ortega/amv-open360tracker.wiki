@@ -33,6 +33,7 @@
 - RVOSD
 - [FrSKY D](https://github.com/raul-ortega/amv-open360tracker/wiki/Protoco-FRSKY_D)
 - FrSKY X
+- MFD
 - HOTT
 - LTM (Light Telemetry)
 
