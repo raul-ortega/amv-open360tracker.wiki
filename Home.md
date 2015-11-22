@@ -40,6 +40,8 @@ Los protocolos soportados son:
 - LTM (Light Telemetry)
 
 [Más información](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Protocolos.pdf) a tener en cuenta sobre el funcionamiento del tracker con éstos protocolos.
+
+También puede [testear los protocolos](https://github.com/raul-ortega/amv-open360tracker/tree/master/telemetry-logs) sin tener el hardware de telemetría correspondiente.sin disponer del hardware de telemetría correspondiente.
 ### Puesta en marcha
 
 - [Calibración](https://github.com/raul-ortega/amv-open360tracker/wiki/Calibraci%C3%B3n).
@@ -55,7 +57,5 @@ Los protocolos soportados son:
 
 - [NAZE32 + Cleanflight + FrsKY D](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/NAZE32%2BCleanflight%2BGPS%2BFrSkyD.pdf)
 
-### Testear protocolos
 
-Es posible [testear los protocolos](https://github.com/raul-ortega/amv-open360tracker/tree/master/telemetry-logs) sin tener el hardware de telemetría correspondiente.
 
