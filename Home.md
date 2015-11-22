@@ -34,6 +34,7 @@
 - [FrSKY D](https://github.com/raul-ortega/amv-open360tracker/wiki/Protoco-FRSKY_D)
 - FrSKY X
 - HOTT
+- LTM (Light Telemetry)
 
 ### Puesta en marcha
 
@@ -49,4 +50,8 @@
 ### Configuraciones:
 
 - [NAZE32 + Cleanflight + FrsKY D](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/NAZE32%2BCleanflight%2BGPS%2BFrSkyD.pdf)
+
+### Testear protocolos
+
+Es posible [testear los protocolos](https://github.com/raul-ortega/amv-open360tracker/tree/master/telemetry-logs) sin tener el hardware de telemetría correspondiente.
 
