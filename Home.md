@@ -28,6 +28,8 @@
 
 ### Protocolos de Telemetría
 
+Los protocolos soportados son:
+
 - GPS Telemetry (telemería GPS directa)
 - MAVLINK
 - RVOSD
@@ -37,6 +39,7 @@
 - HOTT
 - LTM (Light Telemetry)
 
+[Más información](https://github.com/raul-ortega/amv-open360tracker/blob/master/docs/Protocolos.pdf) a tener en cuenta sobre el funcionamiento del tracker con éstos protocolos.
 ### Puesta en marcha
 
 - [Calibración](https://github.com/raul-ortega/amv-open360tracker/wiki/Calibraci%C3%B3n).
