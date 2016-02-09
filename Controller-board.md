@@ -21,8 +21,8 @@
 * D9 Button Calibration
 * UART1 TX --> LOCAL GPS RX
 * UART1 RX --> LOCAL GPS TX
-* D12 Servo PAN
-* D11 Servo TILT
+* D11 Servo PAN
+* D12 Servo TILT
 * D6 LED
 * A0 Battery Monitor
 * A1 Buzzer
